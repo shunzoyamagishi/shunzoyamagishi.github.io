@@ -1,6 +1,17 @@
 {
   "intl": [
     {
+      "title": "Estimation of Vertically Projected Pelvis Position from a Monocular Sports Image through Geometrical-Aware Feature",
+      "authors": "Shunzo Yamagishi, Shuto Ikegami, Chun Xie, Tadahiro Oyama, Itaru Kitahara",
+      "venue": "In Proceedings of the 9th International ACM Workshop on Multimedia Content Analysis in Sports (MMSports '26). Association for Computing Machinery, New York, NY, USA, 100–109.",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1145/3841455.3841524"
+        }
+      ]
+    },
+    {
       "title": "An Accuracy Improvement of Athlete Position Estimation on the Sports Field Based on CG Simulation",
       "authors": "Shunzo Yamagishi, Shuto Ikegami, Chun Xie, Tadahiro Oyama, Itaru Kitahara",
       "venue": "in Proceedings of ISEA 2026 Conference - The Engineering of Sports 16, Washington State University, Jul. 2026",
